@@ -2,7 +2,7 @@ on:
   workflow_call:
     inputs:
       ue_version:
-        default: "5.7"
+        default: "5.9"
         type: string
       plugin_code:
         default: ""
